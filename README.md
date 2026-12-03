@@ -3,8 +3,7 @@
 
 # Projeto **"Cartrix"**
 
-![Logo-Dark-Mode}()
-![Logo-Light-Mode}()
+![Diagrama-de-classes](images/logo_dark.jpeg)
 
 **Autores:**
 
@@ -32,27 +31,49 @@
   - [Diagrama de Classes](#-diagrama-de-classes)
 - [Design](#design-do-projeto)
   - [Paleta de Cores](#-paleta-de-cores)
-  - [Wireframes](#-wireframes)
   - [Tipografia](#-tipografia)
-  - [Protótipo](#-protótipo-do-projeto)
 - [Referências e Fontes](#referências-e-fontes-utilizadas)
 
 <hr>
 
-<div align= "center">
+<div align="center">
 
 # **Objetivo**
 
+O projeto Cartrix tem como objetivo desenvolver um sistema web para o gerenciamento e acompanhamento de frotas de veículos, visando facilitar o controle das informações e auxiliar na organização das atividades relacionadas à manutenção e conservação dos veículos de uma empresa.
 
+A plataforma busca centralizar informações como dados cadastrais dos veículos, quilometragem, condições de uso, danos identificados e histórico de revisões, permitindo que os usuários realizem consultas e atualizações de maneira prática e organizada.
 
-# **Metodologias**
+Além disso, o sistema pretende contribuir para o planejamento das manutenções preventivas e corretivas, proporcionando maior controle sobre a disponibilidade dos veículos e auxiliando na redução de falhas decorrentes da falta de acompanhamento.
 
-
-
-<img height="30px" alt="iconhtml" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
+O projeto tem como público-alvo principalmente pequenas e médias empresas que necessitam de uma solução acessível e simplificada para administrar suas frotas, sem depender de sistemas complexos de gestão empresarial.
 
 </div>
 
+<div align="left">
+
+# **Metodologias**
+
+O desenvolvimento do Cartrix será realizado de maneira incremental, dividido em etapas que permitem organizar as atividades e acompanhar a evolução do projeto.
+
+Inicialmente, será realizado o levantamento e a análise dos requisitos funcionais e não funcionais, identificando as necessidades dos usuários e as principais funcionalidades que deverão ser implementadas.
+
+Em seguida, serão elaborados os diagramas UML e os protótipos das interfaces, utilizando ferramentas de modelagem e design para estruturar as funcionalidades e definir a experiência de utilização do sistema.
+
+Durante a implementação, serão utilizadas tecnologias de desenvolvimento web e ferramentas de controle de versão, permitindo a organização do código-fonte e a colaboração entre os integrantes da equipe.
+
+O desenvolvimento será dividido nas seguintes etapas:
+
+- **Levantamento de requisitos:** identificação e documentação das necessidades e funcionalidades do sistema.
+- **Modelagem do sistema:** elaboração dos diagramas UML e definição da estrutura da aplicação e do banco de dados.
+- **Prototipação:** criação dos wireframes e protótipos das interfaces.
+- **Implementação:** desenvolvimento das funcionalidades, interfaces e integração com o banco de dados.
+- **Testes e validação:** verificação do funcionamento das funcionalidades e identificação de possíveis falhas.
+- **Documentação:** registro das características, funcionalidades e decisões técnicas do projeto.
+
+A equipe utilizará o Git e o GitHub para o controle de versão e compartilhamento do código-fonte, facilitando o desenvolvimento colaborativo e o acompanhamento das alterações realizadas.
+
+</div>
 <div align= "end">
 
 [Voltar ao sumário ↑](#sumário)
@@ -263,18 +284,34 @@ Projeto viável considerando seu uso por empresas menores, visto que as mais con
 
 ## – Paleta de cores:
 
-|           | Nome                | Código HEX | Preview                                                                                                                                                                          |
-| --------: | ------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Cor 1** | Azul escuro         | #5e78ff    | ![Static Badge]() |
+|           | Nome             | Código HEX | Preview |
+|----------:|------------------|------------|---------|
+| **Cor 1** | Vermelho         | #e22718    | ![#e22718](https://singlecolorimage.com/get/e22718/30x30) |
+| **Cor 2** | Cinza escuro     | #262626    | ![#262626](https://singlecolorimage.com/get/262626/30x30) |
+| **Cor 3** | Azul             | #1c69d4    | ![#1c69d4](https://singlecolorimage.com/get/1c69d4/30x30) |
+| **Cor 4** | Cinza            | #6b6b6b    | ![#6b6b6b](https://singlecolorimage.com/get/6b6b6b/30x30) |
 
 ## – Tipografia:
 
-## – Protótipo do Projeto:
+O projeto Cartrix utiliza duas famílias tipográficas para garantir uma identidade visual consistente, moderna e de fácil leitura.
 
-Protótipos disponíveis no [_Figma_](https://www.figma.com).
+| Fonte | Utilização | Estilo |
+|-------|------------|--------|
+| **Inter** | Títulos, cabeçalhos e elementos de destaque | Bold (700) |
+| **Open Sans** | Textos, descrições, formulários e conteúdos gerais | Regular (400) |
 
-- Desktop: [Link]()
-- Mobile: [Link]()
+### – Exemplos:
+
+**Inter Bold**
+
+# Cartrix
+## Gerenciamento de Frotas
+### Controle e organização de veículos
+
+**Open Sans**
+
+O Cartrix é uma plataforma desenvolvida para facilitar o gerenciamento de frotas, permitindo o acompanhamento de veículos, revisões e manutenções de maneira simples e organizada.
+
 
 <div align= "end">
 
@@ -287,8 +324,6 @@ Protótipos disponíveis no [_Figma_](https://www.figma.com).
 # **Referências e Fontes Utilizadas:**
 
 - BRASIL. Lei Geral de Proteção de Dados (LGPD): Lei nº 13.709, de 14 de agosto de 2018.
-
-- FIGMA. Disponível em <https://www.figma.com>.
 
 - SEBRAE. Disponível em <https://canvas-apps.pr.sebrae.com.br>.
 
